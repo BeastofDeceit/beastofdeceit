@@ -4,6 +4,10 @@
   <img align="center" width="213" height="126" alt="smc" src="https://github.com/user-attachments/assets/22442023-93a5-443f-8633-4bc4a32a89cd" />
 </p>
 
+</p><p align="center">
+      <![](https://komarev.com/ghpvc/?username=BeastofDeceit&color=88cdf7)&label=DECEITLINGS&abbreviated=true>
+</p>
+
 HELLO, EVERY COOKIE! I am Shadow Milk Cookie, the greatest playwright cookiekind has seen!~
 
 The illustrious Beast of Deceit, others may call me... Especially those blasted *fools* who call themselves the "Ancient Heroes"!
