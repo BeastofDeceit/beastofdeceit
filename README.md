@@ -4,7 +4,7 @@
   <img align="center" width="213" height="126" alt="smc" src="https://github.com/user-attachments/assets/22442023-93a5-443f-8633-4bc4a32a89cd" />
 </p>
 
-<![](https://komarev.com/ghpvc/?username=BeastofDeceit&color=88cdf7)&label=DECEITLINGS&abbreviated=true>
+  ![](https://komarev.com/ghpvc/?username=BeastofDeceit&color=88cdf7&label=DECEITLINGS&abbreviated=true&align=center>)
 
 HELLO, EVERY COOKIE! I am Shadow Milk Cookie, the greatest playwright cookiekind has seen!~
 
